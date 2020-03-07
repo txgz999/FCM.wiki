@@ -7,25 +7,25 @@
 1. Download the generated config file: google-services.json and add it to the root folder of the Android project, and in its Properties window, change its Build Action to GoogleServicesJson (if this options does not exist, close and restart Visual Studio)
 1. Modify the Properties/AndroidManifest.xml file in the Android project as follows:
    1. add the following inside the root element:
-   ```xml
-   <uses-permission android:name="android.permission.INTERNET" />
-   ```
+      ```xml
+      <uses-permission android:name="android.permission.INTERNET" />
+      ```
    1. add the following inside the application element:
-   ```xml
-   <receiver
-      android:name="com.google.firebase.iid.FirebaseInstanceIdInternalReceiver"
-      android:exported="false" />
-   <receiver
-     android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
-     android:exported="true"
-     android:permission="com.google.android.c2dm.permission.SEND">
-     <intent-filter>
-       <action android:name="com.google.android.c2dm.intent.RECEIVE" />
-       <action android:name="com.google.android.c2dm.intent.REGISTRATION" />
-       <category android:name="${applicationId}" />
-     </intent-filter>
-   </receiver>
-   ```
+      ```xml
+      <receiver
+        android:name="com.google.firebase.iid.FirebaseInstanceIdInternalReceiver"
+        android:exported="false" />
+      <receiver
+        android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+        android:exported="true"
+        android:permission="com.google.android.c2dm.permission.SEND">
+      <intent-filter>
+        <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+        <action android:name="com.google.android.c2dm.intent.REGISTRATION" />
+        <category android:name="${applicationId}" />
+      </intent-filter>
+    </receiver>
+    ```
 1. Create a MyFilebaseIIDService.cs file in the root folder of the Android project, with the following class definition inside age namespace clause, this class will record the registration token
 ```C#
     [Service]
