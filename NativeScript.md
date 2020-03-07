@@ -1,4 +1,4 @@
-NativeScript is a npm package. There is a web site called NativeScript Playground (https://play.nativescript.org) that allow people to try NativeScript without install anything on your local machine. It is a nice remote IDE where you can add, delete, edit components and services, and see the app from your phone. It also saves your work in versions. But in the following, I will focus on develop and build from local machine.
+NativeScript is a npm package. There is a web site called NativeScript Playground (https://play.nativescript.org) that allow people to try NativeScript without install anything on your local machine. It is a nice remote IDE where you can add, delete, edit components and services, and see the app from your phone. It also saves your work in versions. But in the following, I will focus on develop and build from local machine using cmd and VS Code.
 
 ##### Installation and Setup
 
@@ -22,5 +22,18 @@ NativeScript is a npm package. There is a web site called NativeScript Playgroun
 1. Create project
    ```cmd
    tns create ns1 --ng
+   cd ns1
+   Code .
    ```
+1. Install additional packages in order to use ng-cli commands such as `ng g component`:
+   ```cmd 
+   npm i -D @schematics/angular
+   npm i -D @nativescript/schematics
+   ```
+1. Install the NativeScript plugin to support FCM (see https://github.com/EddyVerbruggen/nativescript-plugin-firebase):
+   ```cmd 
+   tns plugin add nativescript-plugin-firebase
+   ```
+   You will be prompted for a bunch of questions. Remember to answer Yes to questions related to Android and Messaging
+   
 
