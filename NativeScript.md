@@ -24,7 +24,7 @@ NativeScript is a npm package. There is a web site called NativeScript Playgroun
    ```cmd 
    setx JAVA_HOME "C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25"
    ```
-1. Add proxy info to the gradle wrapper setting in C:\Users\mynetworkusername\AppData\Roaming\npm\node_modules\nativescript\vendor\gradle-plugin\gradle\wrapper\gradle-wrapper.properties:
+1. (Office only) Add proxy info to the gradle wrapper setting in C:\Users\mynetworkusername\AppData\Roaming\npm\node_modules\nativescript\vendor\gradle-plugin\gradle\wrapper\gradle-wrapper.properties:
    ```
    systemProp.http.proxyHost=myproxyservername
    systemProp.http.proxyPort=myproxyserverport
@@ -35,7 +35,7 @@ NativeScript is a npm package. There is a web site called NativeScript Playgroun
    systemProp.https.proxyUser=myproxyserverusername
    systemProp.https.proxyPassword=myproxyserverpassword
    ```
-1. Add proxy info to the gradle setting in C:\Users\mynetworkusername\.gradle\gradle.properties (create one if not exists):
+1. (Office only) Add proxy info to the gradle setting in C:\Users\mynetworkusername\.gradle\gradle.properties (create one if not exists):
    ```
    org.gradle.daemon=true
    org.gradle.parallel=true
