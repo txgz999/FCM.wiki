@@ -20,7 +20,7 @@ NativeScript is a npm package. There is a web site called NativeScript Playgroun
    ```cmd 
    setx ANDROID_HOME "C:\Program Files (x86)\Android\android-sdk"
    ```
-1. Install JDK if missing and set the JAVA_HOME. The Visual Studio Xamarin installation includes installation of a JDK since Xamarin needs it. We can find its path from "Java Development Kit Location" in Visual Studio menu Tools->Options->Xamarin->Android Settings, simply needs to set JAVA_HOME:
+1. Install JDK if missing and set the JAVA_HOME environment variable. The Visual Studio Xamarin installation includes installation of a JDK since Xamarin needs it. We can find its path from "Java Development Kit Location" in Visual Studio menu Tools->Options->Xamarin->Android Settings, simply needs to set JAVA_HOME:
    ```cmd 
    setx JAVA_HOME "C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25"
    ```
