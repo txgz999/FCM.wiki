@@ -22,6 +22,21 @@ Based on Google documents
    implementation 'com.google.firebase:firebase-messaging:20.1.2'
    ```
 1. Now click the Sync Now link on the top-right corner
+1. Create a MyFirebaseMessagingService.java file, can be in the app/src/main/java/<mypackagename>/ folder
+   ```java
+   public class MyFirebaseMessagingService extends FirebaseMessagingService {
+       private static final String TAG = "MyFirebaseMsgService";
+       
+       @Override
+       public void onNewToken(String token) {
+           Log.d(TAG, "Refreshed token: " + token);  
+           sendRegistrationToServer(token);
+       }
+       private void sendRegistrationToServer(String token) {
+          // TODO: Implement this method to send token to your app server.
+       }
+   }
+   ```
 
    
 
