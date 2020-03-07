@@ -1,4 +1,4 @@
-##### Create a FCM-Enabled Client
+##### Create a FCM-Enabled App
 
 Based on Microsoft documents
 * [Firebase Cloud Messaging](https://docs.microsoft.com/en-us/xamarin/android/data-cloud/google-messaging/firebase-cloud-messaging)
