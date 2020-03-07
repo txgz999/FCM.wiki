@@ -1,4 +1,4 @@
-Android Studio is the official development tool for Android development, which can be downloaded from https://developer.android.com/studio. It supports two programming languages: Java and Kotlin. As of year 2019, 90% of Android Studio users use Kotlin. But in the following we will use Java for illustration.
+Android Studio is the official IDE for Android app development, which can be downloaded from https://developer.android.com/studio. It supports two programming languages: Java and Kotlin. As of year 2019, 90% of Android Studio users use Kotlin. But in the following we will use Java for illustration.
 
 ##### Create a FCM-Enabled Client
 
