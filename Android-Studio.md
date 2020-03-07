@@ -1,0 +1,1 @@
+Android Studio is the official development tool for Android development, which can be downloaded from https://developer.android.com/studio. It supports two programming languages: Java and Kotlin. As of 2020, 90% of Android Studio users use Kotlin. But in the following we will use Java for illustation.
