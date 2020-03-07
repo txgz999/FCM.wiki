@@ -1,4 +1,4 @@
-NativeScript is a npm package. There is a web site called NativeScript Playground (https://play.nativescript.org) that allow people to try NativeScript without install anything on your local machine. It is a nice remote IDE where you can add, delete, edit components and services, and see the app from your phone. It also saves your work in versions. But in the following, I will focus on develop and build from local machine using cmd and VS Code.
+NativeScript (https://www.nativescript.org) is a npm package. There is a web site called NativeScript Playground (https://play.nativescript.org) that allow people to try NativeScript without install anything on your local machine. It is a nice remote IDE where you can add, delete, edit components and services, and see the app from your phone. It also saves your work in versions. But in the following, I will focus on develop and build from local machine using cmd and VS Code.
 
 ##### Installation and Setup
 
@@ -68,4 +68,3 @@ NativeScript is a npm package. There is a web site called NativeScript Playgroun
    You will be prompted for a bunch of questions. Remember to answer Yes to questions related to Android and Messaging
 1. Log into the Firebase Console (https://console.firebase.google.com) using your Google account, create a Firebase project, then register the Android package name with an existing or a new Firebase project. (The Android package name can be found in the nativescript/id field in package.json, change it if you want)
 1. Download the generated config file: google-services.json and save it to the App_Resources/Android folder
-
