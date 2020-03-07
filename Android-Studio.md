@@ -37,6 +37,16 @@ Based on Google documents
        }
    }
    ```
+1. Modify the app/src/AndroidManifest.xml file to add the following in the application element:
+   ```xml
+   <service
+     android:name=".MyFirebaseMessagingService"
+     android:exported="false">
+     <intent-filter>
+       <action android:name="com.google.firebase.MESSAGING_EVENT" />
+     </intent-filter>
+   </service>
+   ```
 
    
 
