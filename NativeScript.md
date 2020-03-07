@@ -44,3 +44,27 @@ NativeScript is a npm package. There is a web site called NativeScript Playgroun
    You will be prompted for a bunch of questions. Remember to answer Yes to questions related to Android and Messaging
 1. Log into the Firebase Console (https://console.firebase.google.com) using your Google account, create a Firebase project, then register the Android package name with an existing or a new Firebase project. (The Android package name can be found in the nativescript/id field in package.json, change it if you want)
 1. Download the generated config file: google-services.json and save it to the App_Resources/Android folder
+1. Add proxy info to the gradle wrapper setting in C:\Users\mynetworkusername\AppData\Roaming\npm\node_modules\nativescript\vendor\gradle-plugin\gradle\wrapper\gradle-wrapper.properties:
+   ```
+   systemProp.http.proxyHost=myproxyservername
+   systemProp.http.proxyPort=myproxyserverport
+   systemProp.http.proxyUser=myproxyserverusername
+   systemProp.http.proxyPassword=myproxyserverpassword
+   systemProp.https.proxyHost=myproxyservername
+   systemProp.https.proxyPort=myproxyserverport
+   systemProp.https.proxyUser=myproxyserverusername
+   systemProp.https.proxyPassword=myproxyserverpassword
+   ```
+1. Add proxy info to the gradle setting in C:\Users\mynetworkusername\.gradle\gradle.properties (create one if not exists):
+   ```
+   org.gradle.daemon=true
+   org.gradle.parallel=true
+   systemProp.http.proxyHost=myproxyservername
+   systemProp.http.proxyPort=myproxyserverport
+   systemProp.http.proxyUser=myproxyserverusername
+   systemProp.http.proxyPassword=myproxyserverpassword
+   systemProp.https.proxyHost=myproxyservername
+   systemProp.https.proxyPort=myproxyserverport
+   systemProp.https.proxyUser=myproxyserverusername
+   systemProp.https.proxyPassword=myproxyserverpassword
+   ```
