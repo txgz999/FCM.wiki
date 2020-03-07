@@ -49,6 +49,6 @@
     }
    ```
 1. Build and run the Android project, the Android emulator would run this app in the foreground. From the Output window, we should be able to find the registration token
-1. Now in the emulator, put the app in background (e.g. by pressing the Home button)
+1. Now in the emulator, move the app to background (e.g. by pressing the Home button)
 1. Got back to the Firebase Console, find the project that this app registered with. From the left menu, choose Grow -> Cloud Messaging, click the “Send your first message” button, Enter Notification tile and Notification text, then Click the “Send test message” button, add the registration token we got in the last step, then click the Test button
 1. You should hear a sound from the emulator, and find the notification message in the system tray, taping it would bring the app to the foreground
