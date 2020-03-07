@@ -2,7 +2,7 @@ Android Studio is the official IDE for Android app development, which can be dow
 
 ##### Create a FCM-Enabled App
 
-Based on Google documents
+The following steps are based on Google documents
 * [Set up a Firebase Cloud Messaging client app on Android](https://firebase.google.com/docs/cloud-messaging/android/client)
 * [Add Firebase to your Android project](https://firebase.google.com/docs/android/setup)
 
