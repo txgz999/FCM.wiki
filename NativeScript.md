@@ -8,7 +8,7 @@ NativeScript is a npm package. There is a web site called NativeScript Playgroun
    ```
 1. (Office only) Enter proxy setting
    ```cmd
-   npm proxy
+   tns proxy
    ```
    then enter the information following the prompts
 1. (Office only) Set the following environment variable would greatly improve the speed of creating project and building app (from one hour to five minutes). Run the following in command line:
