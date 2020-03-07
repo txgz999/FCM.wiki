@@ -1,4 +1,9 @@
 ##### Create a FCM-Enabled Client
+
+Based on Microsoft documents
+* [Firebase Cloud Messaging](https://docs.microsoft.com/en-us/xamarin/android/data-cloud/google-messaging/firebase-cloud-messaging)
+* [FCM Notifications Walkthrough](https://docs.microsoft.com/en-us/xamarin/android/data-cloud/google-messaging/remote-notifications-with-fcm?tabs=windows)
+
 1. Create a new Xamarin Forms multiple platform project. Make sure to check Android in Target Platforms, and Use .NET Standard as Shared Code
 1. Install the Xamarin.GooglePlayServices.Base Nuget package in the Android project
 1. Install the Xamarin.Firebase.Messaging Nuget package in the Android project
