@@ -1,6 +1,6 @@
 NativeScript is a npm package. There is a web site called NativeScript Playground (https://play.nativescript.org) that allow people to try NativeScript without install anything on your local machine. It is a nice remote IDE where you can add, delete, edit components and services, and see the app from your phone. It also saves your work in versions. But in the following, I will focus on develop and build from local machine.
 
-##### Installation
+##### Installation and Setup
 
 1. Install the NativeScript package globally:
    ```cmd
