@@ -1,1 +1,24 @@
-Android Studio is the official development tool for Android development, which can be downloaded from https://developer.android.com/studio. It supports two programming languages: Java and Kotlin. As of 2020, 90% of Android Studio users use Kotlin. But in the following we will use Java for illustation.
+Android Studio is the official development tool for Android development, which can be downloaded from https://developer.android.com/studio. It supports two programming languages: Java and Kotlin. As of year 2019, 90% of Android Studio users use Kotlin. But in the following we will use Java for illustration.
+
+##### Create a FCM-Enabled Client
+
+Based on Google documents
+* [Set up a Firebase Cloud Messaging client app on Android](https://firebase.google.com/docs/cloud-messaging/android/client)
+* [Add Firebase to your Android project](https://firebase.google.com/docs/android/setup)
+
+1. Start a new Android Studio project with Empty Activity template for Phone and Tablet. Choose a proper package name, and Java as Language
+1. Modify build.gradle in the project root folder to add the following line in the dependencies section (If you have difficulty to find this file, make sure you choose Project option from the left File panel):
+   ```
+   classpath 'com.google.gms:google-services:4.3.3'
+   ```
+1. Modify app/build.gradle to add the following line new the top of the file:
+   ```
+   apply plugin: 'com.google.gms.google-services'  // Google Services plugin
+   ``` 
+   and the following line in the dependencies section:
+   ```
+   implementation 'com.google.firebase:firebase-messaging:20.1.2'
+   ```
+1. Now click the Sync Now link on the top-right corner
+   
+
