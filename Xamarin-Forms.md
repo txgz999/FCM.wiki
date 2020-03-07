@@ -8,7 +8,7 @@ Based on Microsoft documents
 1. Install the Xamarin.GooglePlayServices.Base Nuget package in the Android project
 1. Install the Xamarin.Firebase.Messaging Nuget package in the Android project
 1. Find the Android package name, and change if you want, from the Properties/AndroidManifest.xml file in the Android project
-1. Log into Firebase Console (https://console.firebase.google.com) using your Google account, create a Firebase project, then register the Android package name with an existing or a new Firebase project. (The Android package name can be found in the Properties/AndroidManifest.xml file in the Android project in the package attribute of the root node, change it if you want)
+1. Log into the Firebase Console (https://console.firebase.google.com) using your Google account, create a Firebase project, then register the Android package name with an existing or a new Firebase project. (The Android package name can be found in the Properties/AndroidManifest.xml file in the Android project in the package attribute of the root node, change it if you want)
 1. Download the generated config file: google-services.json and add it to the root folder of the Android project, and in its Properties window, change its Build Action to GoogleServicesJson (if this options does not exist, close and restart Visual Studio)
 1. Modify the Properties/AndroidManifest.xml file in the Android project as follows:
    1. add the following inside the root element:
