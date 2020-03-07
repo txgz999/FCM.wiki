@@ -19,13 +19,13 @@
         android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
         android:exported="true"
         android:permission="com.google.android.c2dm.permission.SEND">
-      <intent-filter>
-        <action android:name="com.google.android.c2dm.intent.RECEIVE" />
-        <action android:name="com.google.android.c2dm.intent.REGISTRATION" />
-        <category android:name="${applicationId}" />
-      </intent-filter>
-    </receiver>
-    ```
+        <intent-filter>
+          <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+          <action android:name="com.google.android.c2dm.intent.REGISTRATION" />
+          <category android:name="${applicationId}" />
+        </intent-filter>
+      </receiver>
+      ```
 1. Create a MyFilebaseIIDService.cs file in the root folder of the Android project, with the following class definition inside age namespace clause, this class will record the registration token
    ```C#
     [Service]
