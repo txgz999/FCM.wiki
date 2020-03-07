@@ -7,6 +7,8 @@ Based on Google documents
 * [Add Firebase to your Android project](https://firebase.google.com/docs/android/setup)
 
 1. Start a new Android Studio project with Empty Activity template for Phone and Tablet. Choose a proper package name, and Java as Language
+1. Log into the Firebase Console (https://console.firebase.google.com) using your Google account, create a Firebase project, then register the Android package name with an existing or a new Firebase project. (The Android package name can be found in the Properties/AndroidManifest.xml file in the Android project in the package attribute of the root node, change it if you want)
+1. Download the generated config file: google-services.json and add it to the app folder
 1. Modify build.gradle in the project root folder to add the following line in the dependencies section (If you have difficulty to find this file, make sure you choose Project option from the left File panel):
    ```
    classpath 'com.google.gms:google-services:4.3.3'
@@ -20,5 +22,6 @@ Based on Google documents
    implementation 'com.google.firebase:firebase-messaging:20.1.2'
    ```
 1. Now click the Sync Now link on the top-right corner
+
    
 
