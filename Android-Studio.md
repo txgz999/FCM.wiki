@@ -7,8 +7,6 @@ Based on Google documents
 * [Add Firebase to your Android project](https://firebase.google.com/docs/android/setup)
 
 1. Start a new Android Studio project with Empty Activity template for Phone and Tablet. Choose a proper package name, and Java as Language
-1. Log into the Firebase Console (https://console.firebase.google.com) using your Google account, create a Firebase project, then register the Android package name with an existing or a new Firebase project. (The Android package name can be found in the Properties/AndroidManifest.xml file in the Android project in the package attribute of the root node, change it if you want)
-1. Download the generated config file: google-services.json and add it to the app folder
 1. Modify build.gradle in the project root folder to add the following line in the dependencies section (If you have difficulty to find this file, make sure you choose Project option from the left File panel):
    ```
    classpath 'com.google.gms:google-services:4.3.3'
@@ -22,6 +20,8 @@ Based on Google documents
    implementation 'com.google.firebase:firebase-messaging:20.1.2'
    ```
 1. Now click the Sync Now link on the top-right corner
+1. Log into the Firebase Console (https://console.firebase.google.com) using your Google account, create a Firebase project, then register the Android package name with an existing or a new Firebase project. (The Android package name can be found in the Properties/AndroidManifest.xml file in the Android project in the package attribute of the root node, change it if you want)
+1. Download the generated config file: google-services.json and add it to the app folder
 1. Create a MyFirebaseMessagingService.java file, can be in the app/src/main/java/<mypackagename>/ folder
    ```java
    public class MyFirebaseMessagingService extends FirebaseMessagingService {
@@ -47,6 +47,10 @@ Based on Google documents
      </intent-filter>
    </service>
    ```
+1. Build and run the project, From the Logical window, we should be able to find and record the registration token
+1. The Android emulator would show this app in the foreground. Move the app to background by pressing the Home button
+1. Got back to the Firebase Console, find the project that this app registered with. From the left menu, choose Grow -> Cloud Messaging, click the “Send your first message” button, Enter Notification tile and Notification text, then Click the “Send test message” button, add the registration token we got in the last step, then click the Test button
+1. You should hear a sound from the emulator, and find the notification message in the system tray, taping it would bring the app to the foreground
 
    
 
