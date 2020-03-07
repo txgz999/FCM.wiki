@@ -15,8 +15,15 @@ NativeScript is a npm package. There is a web site called NativeScript Playgroun
    ```cmd
    setx NO_UPDATE_NOTIFIER 1
    ```
-   Close the command line window to make the change effective
-
+   Close the command line window to make the change effective. I tried to change environment variables in the control panel, but it seems the new value is not saved
+1. Install Android SDK if missing and set the ANDROID_HOME environment variable. Since I already have it installed from Visual Studio 2019 with Xamarin installation, just need to set ANDROID_HOME
+   ```cmd 
+   setx ANDROID_HOME "C:\Program Files (x86)\Android\android-sdk"
+   ```
+1. Install JDK if missing and set the JAVA_HOME. The Visual Studio Xamarin installation includes installation of a JDK since Xamarin needs it. We can find its path from "Java Development Kit Location" in Visual Studio menu Tools->Options->Xamarin->Android Settings, simply needs to set JAVA_HOME:
+   ```
+   setx JAVA_HOME "C:\Program Files\Android\Jdk\microsoft_dist_openjdk_1.8.0.25"
+   ```
 
 ##### Create a FCM-Enabled App
 1. Create project
