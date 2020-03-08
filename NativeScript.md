@@ -70,3 +70,32 @@ NativeScript (https://www.nativescript.org) is a npm package. There is a web sit
    * Are you using Firebase Cloud Messaging? (y/n)
 1. Log into the Firebase Console (https://console.firebase.google.com) using your Google account, create a Firebase project, then register the Android package name with an existing or a new Firebase project. (The Android package name can be found in the nativescript/id field in package.json, change it if you want)
 1. Download the generated config file: google-services.json and save it to the App_Resources/Android folder
+1. add to src/app/app.component.ts:
+   ```typescript
+   import * as firebase from "nativescript-plugin-firebase";
+   ```
+   ```typescript
+   ngOnInit(): void {
+       firebase.init({
+           onPushTokenReceivedCallback: function (token) {
+               console.log("Firebase push token: " + token);
+           }
+       }).then(
+           instance => {
+               console.log("firebase.init done");
+           },
+           error => {
+               console.log(`firebase.init error: ${error}`);
+           }
+       );
+   }
+   ```
+1. Start an Android emulator
+1. Build and run the project
+   ```cmd
+   tns run android --emulator
+   ```
+   From the command line window, we should be able to find and record the registration token
+1. The Android emulator would show this app in the foreground. Move the app to background by pressing the Home button
+1. Got back to the Firebase Console, find the project that this app registered with. From the left menu, choose Grow -> Cloud Messaging, click the “Send your first message” button, Enter Notification tile and Notification text, then Click the “Send test message” button, add the registration token we got in the last step, then click the Test button
+1. You should hear a sound from the emulator, and find the notification message in the system tray, taping it would bring the app to the foreground
