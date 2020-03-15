@@ -8,9 +8,9 @@ NativeScript (https://www.nativescript.org) is a npm package. There is a web sit
    ```
 1. (Office only) Enter proxy setting
    ```cmd
-   tns proxy
+   tns proxy set
    ```
-   then enter the information following the prompts
+   then enter Url, Username and Password following the prompts. Notice Url should include protocol and port number (e.g. http://mycompany.com:8080)
 1. (Office only) Set the following environment variable would greatly improve the speed of creating project and building app (from one hour to five minutes). Run the following in command line:
    ```cmd
    setx NO_UPDATE_NOTIFIER 1
