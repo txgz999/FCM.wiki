@@ -54,6 +54,23 @@ The following steps are based on Google documents
 1. You should hear a sound from the emulator, and find the notification message in the system tray, taping it would bring the app to the foreground
 
 ##### Receive Firebase Message
+The code above shows how to get registration token when a new token is generated. To find the registration token anytime, we can use the following code:
+```java
+        FirebaseInstanceId.getInstance().getInstanceId()
+                .addOnCompleteListener(new OnCompleteListener<InstanceIdResult>() {
+                    @Override
+                    public void onComplete(@NonNull Task<InstanceIdResult> task) {
+                        if (!task.isSuccessful()) {
+                            Log.w(TAG, "getInstanceId failed", task.getException());
+                            return;
+                        }
+                        
+                        String token = task.getResult().getToken();
+                        Log.w(TAG, "Token: " + token);
+                    }
+                });
+```
+
 Add the following method to the MyFirebaseMessagingService class:
 ```java
     @Override
