@@ -5,6 +5,7 @@ Android Studio is the official IDE for Android app development, which can be dow
 The following steps are based on Google documents
 * [Set up a Firebase Cloud Messaging client app on Android](https://firebase.google.com/docs/cloud-messaging/android/client)
 * [Add Firebase to your Android project](https://firebase.google.com/docs/android/setup)
+* [Receive messages in an Android app](https://firebase.google.com/docs/cloud-messaging/android/receive)
 
 1. Start a new Android Studio project with Empty Activity template for Phone and Tablet. Choose a proper package name, and Java as Language
 1. Modify build.gradle in the project root folder to add the following line in the dependencies section (If you have difficulty to find this file, make sure you choose Project option from the left File panel):
