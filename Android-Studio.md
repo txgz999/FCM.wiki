@@ -22,7 +22,7 @@ The following steps are based on Google documents
 1. Now click the Sync Now link on the top-right corner
 1. Log into the Firebase Console (https://console.firebase.google.com) using your Google account, create a Firebase project, then register the Android package name with an existing or a new Firebase project. (The Android package name can be found in the Properties/AndroidManifest.xml file in the Android project in the package attribute of the root node, change it if you want)
 1. Download the generated config file: google-services.json and add it to the app folder
-1. Create a MyFirebaseMessagingService.java file, can be in the app/src/main/java/<mypackagename>/ folder
+1. Create a MyFirebaseMessagingService.java file, can be in the app/src/main/java/\<mypackagename>/ folder
    ```java
    public class MyFirebaseMessagingService extends FirebaseMessagingService {
        private static final String TAG = "MyFirebaseMsgService";
