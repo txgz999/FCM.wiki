@@ -90,7 +90,7 @@ NativeScript (https://www.nativescript.org) is a npm package. There is a web sit
        );
    }
    ```
-1. Start an Android emulator
+1. Start an Android emulator (seems optional now)
 1. Build and run the project
    ```cmd
    tns run android --emulator
