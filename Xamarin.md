@@ -1,3 +1,5 @@
+The following describes how to create FCM-Enabled Xamarin Forms app. The same approach also applies to Xamarin Android app.
+
 ##### Create a FCM-Enabled App
 
 The following steps are based on Microsoft documents
