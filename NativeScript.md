@@ -1,4 +1,4 @@
-NativeScript (https://www.nativescript.org) is a npm package. There is a web site called NativeScript Playground (https://play.nativescript.org) that allows people to try NativeScript without install anything on your local machine. It is a nice remote IDE where you can add, delete, edit components and services, and see the app from your phone. It also saves your work in versions. But in the following, I will focus on develop and build from local machine using cmd and VS Code. NativeScript apps can be developed using several popular SPA framework. Here we consider using NativeScript with Angular.
+NativeScript (https://www.nativescript.org) is a npm package. There is a web site called NativeScript Playground (https://play.nativescript.org) that allows people to try NativeScript without installing anything on local machine. It is a nice remote IDE where you can add, delete, edit components and services, and see the app from your phone. It also saves your work in versions. But in the following, I will focus on developing and building from local machine in cmd and VS Code. NativeScript apps can be developed using several popular SPA frameworks. Here we consider using NativeScript with Angular.
 
 ##### Installation and Setup
 
@@ -50,7 +50,7 @@ NativeScript (https://www.nativescript.org) is a npm package. There is a web sit
    ```
 
 ##### Create a FCM-Enabled App
-1. Create project
+1. Create NativeScript project
    ```cmd
    tns create ns1 --ng
    cd ns1
@@ -97,5 +97,5 @@ NativeScript (https://www.nativescript.org) is a npm package. There is a web sit
    ```
    From the command line window, we should be able to find and record the registration token
 1. The Android emulator would show this app in the foreground. Move the app to background by pressing the Home button
-1. Got back to the Firebase Console, find the project that this app registered with. From the left menu, choose Grow -> Cloud Messaging, click the “Send your first message” button, Enter Notification tile and Notification text, then Click the “Send test message” button, add the registration token we got in the last step, then click the Test button
+1. Go back to the Firebase Console, find the project that this app registered with. From the left menu, choose Grow -> Cloud Messaging, click the “Send your first message” button, Enter Notification tile and Notification text, then Click the “Send test message” button, add the registration token we got in the last step, then click the Test button
 1. You should hear a sound from the emulator, and find the notification message in the system tray, taping it would bring the app to the foreground
