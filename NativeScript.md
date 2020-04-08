@@ -95,7 +95,7 @@ NativeScript (https://www.nativescript.org) is a npm package. There is a web sit
    ```cmd
    tns run android --emulator
    ```
-   From the command line window, we should be able to find and record the registration token
+   We better run this command in VS Code Terminal instead of the command line, then we can easily copy the registration token
 1. The Android emulator would show this app in the foreground. Move the app to background by pressing the Home button
 1. Go back to the Firebase Console, find the project that this app registered with. From the left menu, choose Grow -> Cloud Messaging, click the “Send your first message” button, Enter Notification tile and Notification text, then Click the “Send test message” button, add the registration token we got in the last step, then click the Test button
 1. You should hear a sound from the emulator, and find the notification message in the system tray, taping it would bring the app to the foreground
